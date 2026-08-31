@@ -22,8 +22,8 @@
       semua browser & perangkat.
    ========================================================================= */
 
-const SUPABASE_URL = 'https://YOUR-PROJECT-REF.supabase.co'; // <- ganti dengan Project URL Anda
-const SUPABASE_ANON_KEY = 'YOUR-ANON-PUBLIC-KEY';             // <- ganti dengan anon public key Anda
+const SUPABASE_URL = 'https://dcrlxxlnrxflrxblztqq.supabase.co/rest/v1/'; // <- ganti dengan Project URL Anda
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRjcmx4eGxucnhmbHJ4Ymx6dHFxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODgxNTM0OTQsImV4cCI6MjEwMzcyOTQ5NH0.d4SVTxi58yJz6kwwClXSnn5SUQQK7AI_vbK0oDgBlsE';             // <- ganti dengan anon public key Anda
 
 const supabaseConfigured = !SUPABASE_URL.includes('YOUR-PROJECT-REF') && !SUPABASE_ANON_KEY.includes('YOUR-ANON-PUBLIC-KEY');
 
